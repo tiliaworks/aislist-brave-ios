@@ -1,6 +1,6 @@
 ! AiSList - Brave iOS YouTube channel blocklist
 ! Source: https://raw.githubusercontent.com/Override92/AiSList/main/AiSList/aislist_blocklist.txt
-! Total channels: 70233
+! Total channels: 70230
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@--N4R1"]):upward(ytm-media-item)
 
@@ -1763,8 +1763,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@africaaimoviestv"]):upw
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AfricaAIStories-u2c"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AfricaAitales"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@Africabce"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@africabeyondthe_headlines"]):upward(ytm-media-item)
 
@@ -4419,8 +4417,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ai-creation7fb"]):upwar
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AI-DanceStar"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AI-Decode132"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@ai-did-that-u8f"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AI-DramaReel"]):upward(ytm-media-item)
 
@@ -13990,8 +13986,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@alpha_kidsai"]):upward(
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AlphaAffirmations"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@Alphaaimusic11"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AlphaCrown_123"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@alphadecoded-t5l"]):upward(ytm-media-item)
@@ -14203,6 +14197,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ALstudioZ1"]):upward(yt
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ALT-BEAT"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AltaMedia"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@altarikhkamilan"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@AltarSonoroofc"]):upward(ytm-media-item)
 
@@ -17611,8 +17607,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ArthurRevivesthePast"])
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ArthursPhysics"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ArthursStories-o5n"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@arthurthebrave"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ArthurWW2"]):upward(ytm-media-item)
 
@@ -23490,8 +23484,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@BlackVoicesUncut"]):upw
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@BlackVoltageRock"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@BlackvoltRiffs"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@BlackVow-o4b"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@BlackWealthTales"]):upward(ytm-media-item)
@@ -25672,8 +25664,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@Budgie_Psychology"]):up
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@BudiOceans"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@BuffettMoneyMentality"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@buffistuff"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@buffstories"]):upward(ytm-media-item)
@@ -25931,6 +25921,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@bunnyーchef"]):upward(
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@BUPSSTORY"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Buried.Empires"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@buried_history-1"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Buried_History_with_Jonathan"]):upward(ytm-media-item)
 
@@ -27620,6 +27612,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@Casualmarketsffv"]):upw
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@CasualStoriesRR"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@casualwealth-x3n"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@cat-ai99"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Cat-Cookingfood"]):upward(ytm-media-item)
@@ -28831,6 +28825,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ChansonAura"]):upward(y
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@chansonsdamourdautrefois"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@CHANTHORN-007"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@chanthorn-tv"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@chantsdelumiere"]):upward(ytm-media-item)
 
@@ -31672,8 +31668,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ConflictAtlas3010"]):up
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ConflictosFamiliares-68"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@ConflictSignals"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ConflictStoryArchives"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@confusing-firearms"]):upward(ytm-media-item)
@@ -31795,8 +31789,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@Continue-x1"]):upward(y
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@continuity2405"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Continuumstories"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@ContourBattles"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Contradoxxa"]):upward(ytm-media-item)
 
@@ -37728,6 +37720,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@DilawnaKandila"]):upwar
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@dilchaspitihaas"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@dildarstudio17"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@dildil-t5k"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@DileepsEdit"]):upward(ytm-media-item)
@@ -38281,8 +38275,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@DJVIKKTHAKOR"]):upward(
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@DjVonk"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@DJZanivariaAfrobeats"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@djzitabeat"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@DJZYNEXEDM"]):upward(ytm-media-item)
 
@@ -61608,8 +61600,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@HypeMix-USA"]):upward(y
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@HypeofSecrets"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@HypeOrRealPod"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@hypeorrealpodcast"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Hyper-AI-Studio"]):upward(ytm-media-item)
@@ -67766,6 +67756,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@KazukiMangaRecap222"]):
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@kazura70swingneck"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@kazura_k2r"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@KazutheCarGuy"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@KażdaPostać"]):upward(ytm-media-item)
@@ -70704,6 +70696,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@laws-y5t"]):upward(ytm-
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Lawsofnature-l5n"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@lawsoftheinnerworld"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LawStudentExplainsMoney"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LawWhileYouSleep"]):upward(ytm-media-item)
@@ -71910,6 +71904,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@likedemaat"]):upward(yt
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LikeOnMusics"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@likhang_malaya"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Lil-wicked918"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@lil_dan_xxii"]):upward(ytm-media-item)
@@ -72019,6 +72015,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@LimitlessGrowthAudioboo
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@limitlesssurfer"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@limliAI"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@limomovie"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LimoOfficialMusic"]):upward(ytm-media-item)
 
@@ -72818,6 +72816,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@LogicalMoney72"]):upwar
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LogicalWealth-x7p"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@logicbeanshorts"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LogicBuildAI"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@logiclayerexplaination"]):upward(ytm-media-item)
@@ -73291,8 +73291,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@LostMethodsArchive"]):u
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@lostmonkeytale"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LostMoonSessions"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@LostMotionArchive"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@LostMotionArchive07"]):upward(ytm-media-item)
 
@@ -82092,8 +82090,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@Most_Dangerous"]):upwar
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Most_High_Movies"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@mostafahatem-m5m"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@MostafaZeinAii"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@MOSTBORINGHISTORYOFEVER"]):upward(ytm-media-item)
@@ -82999,8 +82995,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@MrNoPlanA"]):upward(ytm
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@MrOddLives"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@MrOweExplains"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@MrOwnerNYC"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@MrOwnerWartime"]):upward(ytm-media-item)
 
@@ -86132,8 +86126,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@NevaVira"]):upward(ytm-
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@never_ever_never_land"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@Neveradullstory"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@NeverEndTopIC"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Neverenoughconfessions"]):upward(ytm-media-item)
@@ -87602,6 +87594,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@NomadMusic2026"]):upwar
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@nomanAi_Vlog98"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@nomandlumi"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@NomanPolin"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@nomdelachaine-t8o"]):upward(ytm-media-item)
@@ -87891,8 +87885,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@NorthstarStories-i2u"])
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@NorthStorm-Records"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@northtexasunexplained"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@northuncovered-l7z"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@NORTHVOW"]):upward(ytm-media-item)
 
@@ -89429,8 +89421,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@oldcountrymonsters"]):u
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@oldcrewrailroad"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@OldDadREVEN"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@OldDadRevengeUSA"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@OldEarthStories"]):upward(ytm-media-item)
 
@@ -92490,8 +92480,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@perfectrainsound"]):upw
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@PerfectRevengeStories-b4u"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@Perilogue"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@perioddramaa"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@PERIODLOVEANDROMANCE"]):upward(ytm-media-item)
@@ -94158,8 +94146,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@POVAPeasantintheromaner
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@POVArchives2"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@POVArchivesai"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@PovarTea"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@POVAssets13"]):upward(ytm-media-item)
@@ -95411,8 +95397,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@project_hanno"]):upward
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Project_POV"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Project_Starbound"]):upward(ytm-media-item)
-
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@project_x.e.r.a"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ProjectAILifeAI"]):upward(ytm-media-item)
 
@@ -103808,6 +103792,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@SaraBuildsBrands"]):upw
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@SaraenelTiempo"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@sarah_abro"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@SarahAIFilms"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Sarahaistories09"]):upward(ytm-media-item)
@@ -106945,6 +106931,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@sierenada"]):upward(ytm
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@SiestaDogTV"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@SifaRahman-k5r"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@sifilmmakingadvantage"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@SIG9NAL-official"]):upward(ytm-media-item)
 
@@ -110882,6 +110870,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@srscatstory"]):upward(y
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@srskvmusic"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@srt09neha987"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@srt8hellcat34"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@srtanimals"]):upward(ytm-media-item)
@@ -111517,6 +111507,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@StepIntoHistoryy"]):upw
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@StepintoIf"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@StepUpTech-q8g"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@ster2.2-s"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@StereoFlashMusic"]):upward(ytm-media-item)
 
@@ -116086,8 +116078,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@TeaterLemon"]):upward(y
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@teatime_bl"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@teatrodocoracao"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Tech-1-Uncovered"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Tech-Archive"]):upward(ytm-media-item)
@@ -120548,8 +120538,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheIronChoir-music"]):u
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheIronFarmerYT"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@theironfatherstories"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheIronFront-j3t"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheIronFrontier-r4b"]):upward(ytm-media-item)
@@ -122567,6 +122555,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheSimpleBible-US"]):up
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheSimpleFarmer12"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TheSingBible"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@thesinginglore"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@thesingingtavern"]):upward(ytm-media-item)
 
@@ -124587,6 +124577,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@TimeRoadEvolution"]):up
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@TimeRoamerTV"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Timeshiftai1"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@timeslipkdrama"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@timeslipshorts"]):upward(ytm-media-item)
 
@@ -132740,8 +132732,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@VoxDeiIgnis"]):upward(y
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@VOXENDASOUNDS"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@VoxEternaMusic"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@VoxiMiam"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@VOXLAGU"]):upward(ytm-media-item)
@@ -136700,6 +136690,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@WTFCDFoxy"]):upward(ytm
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@wtfflix_gta"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@wtfflix_ufc"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@wtfmediaofficial"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@wtinsight"]):upward(ytm-media-item)
@@ -138622,8 +138614,6 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZeitbildChronik"]):upwa
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@zeitenfund"]):upward(ytm-media-item)
 
-m.youtube.com##ytm-media-item a:not([class]):is([href="/@zeitflustern0"]):upward(ytm-media-item)
-
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@Zeitflüstern0"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZeitgeistDesk"]):upward(ytm-media-item)
@@ -139002,6 +138992,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZinaEpicTales"]):upward
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZindagiFile"]):upward(ytm-media-item)
 
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@zindagikerang-y4u"]):upward(ytm-media-item)
+
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZingoStories2"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZinkastheBard"]):upward(ytm-media-item)
@@ -139169,6 +139161,8 @@ m.youtube.com##ytm-media-item a:not([class]):is([href="/@zonaindustrial-l1s"]):u
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZonaTech.X"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@ZonaX_spain"]):upward(ytm-media-item)
+
+m.youtube.com##ytm-media-item a:not([class]):is([href="/@zondefilm"]):upward(ytm-media-item)
 
 m.youtube.com##ytm-media-item a:not([class]):is([href="/@zondiscounts"]):upward(ytm-media-item)
 
